@@ -199,7 +199,7 @@ r.load_data(file_path)
 # Menu
 while True:
 
-    print("\n===== RETAIL SALES ANALYZER =====")
+    print("\n RETAIL SALES ANALYZER")
     print("1. Show Sales")
     print("2. Calculate Metrics")
     print("3. Filter Sales")
