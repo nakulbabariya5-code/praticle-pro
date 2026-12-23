@@ -13,7 +13,7 @@ This repository contains Python practical programs and exercises completed durin
 
 ## Purpose
 To practice Python programming, improve problem-solving skills, and build practical knowledge for data analysis.
-## 📸 Screenshots of Output
+## Screenshots of Output
 
 ### 1. Output Screenshot 1
 ![Output 1](https://github.com/user-attachments/assets/db4a1fcd-8e23-43fb-af30-69dc03dce96b)
