@@ -186,6 +186,25 @@ class RetailAnalyzer:
         plt.tight_layout()
         plt.show()
 
+       # Pie Chart
+        category = self.df.groupby("Category")["Total Sales"].sum()
+
+        plt.figure(figsize=(8, 6))
+        plt.pie(
+            category.values,
+            labels=category.index,
+            autopct="%1.1f%%"
+        )
+        plt.title("Category-wise Sales Distribution")
+        plt.show()
+
+        # Histogram
+        plt.figure(figsize=(8, 6))
+        sns.histplot(self.df["Total Sales"], bins=10, kde=True)
+        plt.title("Total Sales Distribution")
+        plt.xlabel("Total Sales")
+        plt.ylabel("Frequency")
+        plt.show()
 
 # Main Program
 
